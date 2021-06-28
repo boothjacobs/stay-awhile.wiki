@@ -9,6 +9,18 @@
 * Accessed by guest accounts only
 * Dashboard of upcoming bookings, open invoices, past experiences (reviews)
 
+## /guest/:id/bookings
+* Accessed by guest accounts only
+* Detailed list of upcoming bookings with edit links
+
+## /guest/:id/invoices
+* Accessed by guest accounts only
+* Detailed list of open invoices (with payment links as stretch feature)
+
+## /guest/:id/reviews
+* Accessed by guest accounts only
+* List of all reviews posted by user
+
 ## /destination/:id
 * "Profile" of a resort/lodge/ranch with description, rates, and option to book
 
