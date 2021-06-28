@@ -1,3 +1,6 @@
+![schema](https://github.com/boothjacobs/stay-awhile/blob/main/StayAwhile-schema.png?raw=true)
+
+
 ## Users
 *   **id** int [pk, increment]
 *   **full_name** varchar
