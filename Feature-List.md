@@ -25,6 +25,7 @@
 ***
 
 # Future Features
+* PayPal integration to pay invoices
 * Google maps API to display Ranch location on Ranch pages
 * Staff management on Staff side
 * Activity matching between staff members and guests
