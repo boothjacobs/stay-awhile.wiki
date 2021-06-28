@@ -1,7 +1,5 @@
 # MVPs
 
-***
-
 ## Ranch CRUD
 * Staff accounts have the ability to create (edit and delete) a Ranch page which is available for bookings
 
@@ -25,7 +23,8 @@
 * Staff accounts can create, edit, and delete Invoices associated with Bookings, which are viewable by the Guests attached to them
 
 ***
-## Future Features
+
+# Future Features
 * Google maps API to display Ranch location on Ranch pages
 * Staff management on Staff side
 * Activity matching between staff members and guests
