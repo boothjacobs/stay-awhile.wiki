@@ -23,10 +23,6 @@
 * Accessed by staff accounts only
 * List of current/upcoming bookings
 
-## /staff/profile
-* Accessed by staff accounts only
-* The "profile" of the staff account's ranch
-
 ## /staff/profile/update
 * Accessed by staff accounts only
-* Edit or delete ranch page
+* Edit or delete the "profile" of the staff account's ranch
