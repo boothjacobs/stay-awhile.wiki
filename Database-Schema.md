@@ -1,4 +1,4 @@
-![schema](https://github.com/boothjacobs/stay-awhile/blob/main/StayAwhile-schema.png?raw=true)
+![schema](https://github.com/boothjacobs/stay-awhile/blob/main/notes/StayAwhile-schema.png?raw=true)
 https://dbdiagram.io/d/60d8dabadd6a59714821a30c
 
 
