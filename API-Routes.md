@@ -1,13 +1,13 @@
-## /api/user/signup
+### /api/user/signup
 `POST`
 
-### /api/login
+### /api/user/login
 `POST`
 
-### /api/logout
+### /api/user/logout
 `GET`
 
-## /api/user/:id
+## /api/user
 `PUT`
 `DELETE`
 
