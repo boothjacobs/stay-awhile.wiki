@@ -5,19 +5,19 @@
 * Accessed by staff accounts only
 * Dashboard of open bookings, invoices, available rooms
 
-## /guest/:id
+## /guest/dashboard
 * Accessed by guest accounts only
 * Dashboard of upcoming bookings, open invoices, past experiences (reviews)
 
-## /guest/:id/bookings
+## /guest/bookings
 * Accessed by guest accounts only
 * Detailed list of upcoming bookings with edit links
 
-## /guest/:id/invoices
+## /guest/invoices
 * Accessed by guest accounts only
 * Detailed list of open invoices (with payment links as stretch feature)
 
-## /guest/:id/reviews
+## /guest/reviews
 * Accessed by guest accounts only
 * List of all reviews posted by user
 
