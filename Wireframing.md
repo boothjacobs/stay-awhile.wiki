@@ -1,1 +1,1 @@
-![wireframe](https://github.com/boothjacobs/stay-awhile/blob/main/stayAwhile-wireframe.png?raw=true)
+![wireframe](https://github.com/boothjacobs/stay-awhile/blob/main/notes/stayAwhile-wireframe.png?raw=true)
