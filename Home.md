@@ -1,5 +1,7 @@
 Welcome to the stay-awhile wiki!
 
+StayAwhile is a booking platform for dude ranches and fishing lodges, loosely based on [https://romeobravosoftware.com/software-products/](Lodge-ical) with the goal of simplifying and creating a more intuitive UI.
+
 [Feature List](https://github.com/boothjacobs/stay-awhile/wiki/Feature-List)
 
 [Front End Routes](https://github.com/boothjacobs/stay-awhile/wiki/Front-End-Routes)
