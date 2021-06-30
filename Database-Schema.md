@@ -23,7 +23,7 @@ https://dbdiagram.io/d/60d8dabadd6a59714821a30c
 *   **guest_id** int [ref: - users.id]
 *   **cabin_id** int [ref: > cabins.id]
 *   **interests** varchar _multi-select_
-*   **start_date **date
+*   **start_date** date
 *   **end_date** date
  
 ## Invoices
