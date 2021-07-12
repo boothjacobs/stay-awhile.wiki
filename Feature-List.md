@@ -30,11 +30,3 @@
 * Guest accounts can create, edit, and delete reviews for Ranches where they have had Bookings.
 * Reviews are viewable on the Ranch profile page, which is accessible without login.
 
-***
-
-# Future Features
-* PayPal integration to pay invoices
-* Google maps API to display Ranch location on Ranch pages
-* Staff management on Staff side
-* Activity matching between staff members and guests
-* Automated correspondence (deposit reminders etc)
